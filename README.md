@@ -2,6 +2,8 @@
 
 A Data Science master's project at UP FAMNIT that turns a protein structure into a graph, counts cycles in local groups of residues, and displays examples in interactive 3D.
 
+![3D view of the largest patch in 1VFB with grey residue points and five colored cycles of lengths 7 through 11](assets/largest-patch-3d.png)
+
 ## How it works
 
 1. **Build the graph.** Read the 3D coordinates of the alpha carbon (Cα) of each residue in the selected protein chain. Each Cα is a graph node. Join two nodes when they are at most 6 Å apart.
