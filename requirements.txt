@@ -1,0 +1,4 @@
+ipykernel
+nbformat>=4.2
+pandas
+plotly
